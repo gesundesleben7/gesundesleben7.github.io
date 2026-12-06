@@ -1,1 +1,3 @@
-# gesundesleben7.github.io
+# Feierabend-Routine
+
+Statische Website, gehostet auf GitHub Pages.
